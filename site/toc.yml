@@ -40,6 +40,8 @@
       href: /docs/getting-started/v3/custom-serialization
     - name: Writing a Custom Runner Reporter
       href: /docs/getting-started/v3/custom-runner-reporter
+    - name: Extensibility with Native AOT
+      href: /docs/getting-started/v3/native-aot-extensibility
   - name: Microsoft Testing Platform (MTP)
     items:
     - name: Microsoft Testing Platform in v3
