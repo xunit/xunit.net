@@ -115,14 +115,14 @@ img.oversize {
   max-width: 95%;
 }
 
-.border {
+.drop-shadow {
   background-color: #ccc;
   display: inline-block;
   margin-left: 15px;
   box-shadow: 3px 3px 20px #666;
 }
 
-[data-bs-theme='dark'] .border {
+[data-bs-theme='dark'] .drop-shadow {
   background-color: #2e3436;
   box-shadow: 3px 3px 20px #888;
 }
