@@ -8,13 +8,13 @@
   - name: Latest Releases
     items:
     - name: Core Framework v3
-      href: /releases/v3/4.0.3
+      href: /releases/v3/4.0.4
     - name: Core Framework v2
       href: /releases/v2/2.9.3
     - name: Analyzers
-      href: /releases/analyzers/2.3.0
+      href: /releases/analyzers/2.4.0
     - name: Visual Studio adapter
-      href: /releases/visualstudio/4.0.1
+      href: /releases/visualstudio/4.0.2
 
 - name: xUnit.net v3
   items:
