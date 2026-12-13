@@ -2,7 +2,7 @@
 analyzer: true
 title: xUnit2033
 description: Use the assertion return value instead of re-deriving it
-severity: Warning
+severity: Info
 v2: true
 v3: true
 aot: true
